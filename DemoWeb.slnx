@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DemoWeb.MVC/DemoWeb.MVC.csproj" />
+  <Project Path="DemoWeb.MyLibrary/DemoWeb.MyLibrary.csproj" />
+</Solution>
